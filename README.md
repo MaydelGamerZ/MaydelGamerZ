@@ -7,8 +7,7 @@ Hola, soy Maydel. Combino desarrollo de software con experiencia en auditoría, 
 ## Proyectos
 
 <p>
-  <a href="https://github.com/MaydelGamerZ/batalla-de-nieve"><img src="img/nieve.webp" width="49%" alt="Batalla de Nieve, videojuego en 3D hecho en Unity"></a>
-  <a href="https://github.com/MaydelGamerZ/SIO-Control"><img src="img/sio.webp" width="49%" alt="SIO-Control, conteo de inventario entre varios usuarios"></a>
+  <a href="https://github.com/MaydelGamerZ/batalla-de-nieve"><img src="img/nieve-ancha.webp" width="100%" alt="Batalla de Nieve, videojuego en 3D hecho en Unity"></a>
 </p>
 <p>
   <a href="https://mgzseguros.online"><img src="img/seguros.webp" width="49%" alt="MGZ Seguros, mi sitio como asesor"></a>

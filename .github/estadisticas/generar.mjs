@@ -1,4 +1,5 @@
 // Dibuja img/estadisticas.svg con los datos públicos del perfil.
+// Se ejecuta cada día con GitHub Actions.
 import { readFileSync, writeFileSync } from 'node:fs'
 const usuario = process.env.USUARIO
 const consulta = `query($u:String!){user(login:$u){
