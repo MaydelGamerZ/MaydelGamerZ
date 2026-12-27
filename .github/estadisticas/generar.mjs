@@ -35,7 +35,7 @@ const barras = (datos, x, ancho, base, alto) => {
     return `${barra}<text class="e" x="${cx}" y="${base + 28}" text-anchor="middle">${n}</text><text class="v" x="${cx}" y="${y - 10}" text-anchor="middle">${num(v)}</text>`
   }).join('')
 }
-const cifras = [[num(cal.totalContributions), 'contribuciones en un año'], [num(activos), 'días con actividad'], [num(mejor), mejor === 1 ? 'día seguido, mi mejor racha' : 'días seguidos, mi mejor racha'], [num(j.data.user.repositories.totalCount), 'repositorios públicos']]
+const cifras = [[num(cal.totalContributions), 'contribuciones en un año'], [num(activos), 'días con actividad'], [num(mejor), mejor === 1 ? 'día seguido, mi mejor racha' : 'días seguidos, mejor racha'], [num(j.data.user.repositories.totalCount), 'repositorios públicos']]
 const fecha = new Intl.DateTimeFormat('es-MX', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Mazatlan' }).format(new Date())
 const resumen = cifras.map((c) => c.join(' ')).join(', ')
 
@@ -49,6 +49,6 @@ ${cifras.map(([a, b], i) => `<text class="n" x="${56 + i * 300}" y="108">${a}</t
 <text class="t" x="56" y="238">Contribuciones por mes</text>${barras(porMes, 44, 720, 536, 220)}
 <text class="t" x="816" y="238">Por día de la semana</text>${barras(semana, 804, 432, 536, 220)}
 <path stroke="#4066A8" d="M56 536.5H752M816 536.5H1224"/>
-<text class="e" x="56" y="597">Actualizado el ${fecha}. En dorado, el valor más alto.</text>
+<text class="e" x="56" y="597">Actualizado el ${fecha}. En dorado, el valor más alto. Solo cuenta el trabajo público.</text>
 </svg>`)
 console.log(resumen, porMes, semana)
