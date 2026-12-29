@@ -7,6 +7,9 @@ Hola, soy Maydel. Combino desarrollo de software con experiencia en auditoría, 
 ## Proyectos
 
 <p>
+  <a href="https://armysecrets.online"><img src="img/army.webp" width="100%" alt="ARMY Secret, comunidad en línea para fans de BTS"></a>
+</p>
+<p>
   <a href="https://github.com/MaydelGamerZ/batalla-de-nieve"><img src="img/nieve-ancha.webp" width="100%" alt="Batalla de Nieve, videojuego en 3D hecho en Unity"></a>
 </p>
 <p>
@@ -34,4 +37,4 @@ Hola, soy Maydel. Combino desarrollo de software con experiencia en auditoría, 
 
 <img src="img/estadisticas.svg" width="100%" alt="Estadísticas de mi actividad pública en GitHub, actualizadas cada día">
 
-<sub>Foto de Mazatlán en la portada: <a href="https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Mazatl%C3%A1n.jpg">Panoramic view of Mazatlán</a>, de Gzzz, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, con color modificado.</sub>
+<sub>Foto de Mazatlán en la portada: <a href="https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Mazatl%C3%A1n.jpg">Panoramic view of Mazatlán</a>, de Gzzz, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, con color modificado. En la captura de ARMY Secret: <a href="https://commons.wikimedia.org/wiki/File:BTS_Arirang_World_Tour_in_Paris_(17_July_2026)_-_stadium_view.jpg">BTS Arirang World Tour in Paris</a>, de Chiyako92, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</sub>
